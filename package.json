@@ -1,0 +1,20 @@
+{
+  "name": "goty",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.10.0",
+  "devDependencies": {
+    "@oxc-minify/binding-linux-x64-gnu": "^0.101.0",
+    "@oxc-parser/binding-linux-x64-gnu": "^0.101.0",
+    "@oxc-resolver/binding-linux-x64-gnu": "^11.14.2",
+    "@oxc-transform/binding-linux-x64-gnu": "^0.101.0",
+    "jiti": "^2.6.1"
+  }
+}

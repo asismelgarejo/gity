@@ -1,0 +1,6 @@
+{
+  "extends": [
+    "../../tsconfig.json",
+    "./.nuxt/tsconfig.json"
+  ]
+}
